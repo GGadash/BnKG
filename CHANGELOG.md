@@ -1,5 +1,7 @@
 # Changelog
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 ## 2026-10-10 — Restart after Stop fix (source)
 
 - Normal Start/Pause now accepts ResultMeasured after Stop. Already-stopped Stop is a harmless no-op. Brief transitional states receive bounded GET-only settling; toggles are never retried.
@@ -124,3 +126,5 @@ Pending: real capabilities, integrated screen, full parameter semantics, device 
 - Isolated the build dependency search and added diagnostic/clean build options.
 - Verified the windowed portable ZIP after extraction into a path containing spaces with a Windows-only PATH.
 - Added repeatable portable verification and refreshed migration instructions.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

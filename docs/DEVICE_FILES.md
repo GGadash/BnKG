@@ -1,5 +1,7 @@
 # B&KG — saved instrument files and local history
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 ## Local BnKG sessions
 
 Open **Sessions & export → Browse history → Browse local session…** and select a BnKG `.sqlite` log. Reads are local and read-only; no SLM connection is required. Pages contain at most 100 rows. The upper sample boundary stays fixed while paging; Refresh includes newer rows if logging continues. PC receipt times and connection elapsed seconds are not instrument integration periods.
@@ -25,3 +27,5 @@ Directory JSON is limited to 2 MB; searches stop after 200 dated folders or appr
 The [official SLM WebXi protocol specification, section 7.1](https://github.com/hbkworld/Open-Interface-for-Sound-Level-Meter/blob/master/Documentation/SLM%20WebXi%20protocol%20specification.pdf) defines direct GET retrieval of advertised File nodes. Existing 2255 evidence uses `/webxi/Applications/SLM/Data`, dated folders, measurement folders and `.total.bkc` children. No alternate FileSystem path is assumed.
 
 This firmware needs literal `$` delimiters; `%24` previously returned HTTP 500. BnKG preserves `$` and rejects traversal/query/fragment/control characters in directory names. On 2026-09-28, one advertised native file was downloaded read-only and preserved privately with a SHA-256 receipt. Offline tests cover original-byte identity, overwrite races, cancellation, truncation, size limits, redirects, encoded/partial responses and historical source isolation. Linux/2245/other firmware remain unverified. Native total interpretation now has the narrow independent comparison described in [BKC decoding](BKC_DECODING.md).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

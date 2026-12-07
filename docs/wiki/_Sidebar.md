@@ -6,3 +6,5 @@
 - [Build and contribute](Build-and-contribute)
 
 - [Screenshot gallery](Screenshots)
+
+- [HBKG successor](https://github.com/GGadash/HBKG/wiki)

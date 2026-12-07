@@ -1,5 +1,7 @@
 # Optional FFmpeg setup
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 B&KG screen recording always saves original PNGs and receipt timing. MP4 additionally needs **ffmpeg + ffprobe from the same trusted build**, with the `libx264` encoder. Tool discovery does not execute/download anything; encoding runs only after an explicit recording finishes. Audio capture/decoding is not implemented, regardless of the external tool's codecs.
 
 ## Windows (Python, Executable Portable or Standalone)
@@ -49,3 +51,5 @@ The selected Gyan build is GPLv3 (its exact LICENSE and build configuration cont
 ## Audio capture update — 2026-10-02
 
 [Instrument FLAC capture](AUDIO_CAPTURE.md) now works independently of FFmpeg. Playback, native AAC/Opus exports and receipt-aligned paired MP4 are implemented; see the audio guide for timing limits and controls. Qt Multimedia playback includes its own shared FFmpeg libraries, distinct from the optional external encoder executables; see [dependency sources](DEPENDENCY_SOURCES.md).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

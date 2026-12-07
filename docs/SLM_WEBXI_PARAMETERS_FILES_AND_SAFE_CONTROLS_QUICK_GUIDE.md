@@ -1,5 +1,7 @@
 # SLM Web-XI: Parameters, Files, Markers and Safe Controls
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Brief, language-independent reference • 2026-10-10
 
 Applies to HBK 2255 / B&K 2245 Open Interface concepts. Actual calls below were verified where stated on **2255 firmware 1.3.0.478**; discover capabilities for each model/firmware. Full Web-XI access requires the appropriate instrument licence. This is the SLM Open Interface, not the separate LAN-XI API. [Official documentation](https://github.com/hbkworld/Open-Interface-for-Sound-Level-Meter).
@@ -73,3 +75,5 @@ ENP supports measurement markers, including categorization and exclusions, as do
 **Native marker write-back remains unverified:** no confirmed public endpoint/payload was established from the inspected SLM action/setup/output/sequence metadata. Do not invent a Marker PUT or upload arbitrary JSON/XML to AppData. Before implementing write-back, obtain the manufacturer schema or authorized protocol evidence, verify category/time/measurement association, then test one marker and its round-trip persistence. ENP's feature availability alone does not establish the API call.
 
 Protocol reference: [official Web-XI specification, including storage](https://github.com/hbkworld/Open-Interface-for-Sound-Level-Meter/blob/master/Documentation/SLM%20WebXi%20protocol%20specification.pdf). Instrument-specific observations above are evidence, not guarantees for all firmware.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

@@ -1,5 +1,7 @@
 # B&KG — Metadata and GPS claim check
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Checked 2026-09-20 using official HBK references and GET-only inspection of the connected 2255 firmware 1.3.0.478. No settings, measurements, annotations or calibration were written. These observations are specific to that firmware/configuration; private raw captures remain in excluded `.cache/batch5`.
 
 ## Findings
@@ -39,3 +41,5 @@ Current microphone setup fields are selectable too. Their values are read-only i
 **Local export option:** first add explicit validated coordinate entry/connector selection, then optional per-row source/time/accuracy fields and Google Maps/OpenStreetMap links. Keep local location separate from instrument metadata. Maps open only on deliberate click. PDF remains a separate future export feature.
 
 **Implemented text-slot option:** the location panel uses live enabled-slot String access, coordinate validation, preview, two confirmations, arming, one PUT, read-back and a durable audit. It requires idle Activated state and refuses changed/expired previews. Real write/save acceptance is pending; see [LOCATION_TRANSFER.md](LOCATION_TRANSFER.md). Native GPS injection and AppData association need independent vendor/protocol evidence; do not guess a URL or upload XML/JSON merely because the container accepts POST.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

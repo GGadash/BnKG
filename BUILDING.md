@@ -1,5 +1,7 @@
 # Build and verify B&KG
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Packaging and publication were authorized on 2026-09-20. Windows x64 Python 3.12.14 is the tested build runtime; the source declares Python 3.12–3.14.
 
 Create `.venv` with Python 3.12, then install pinned tools:
@@ -37,3 +39,5 @@ See [Ubuntu setup](docs/LINUX.md). Build on Ubuntu 22.04 x86-64 using `python sc
 `python scripts/prepare_public_source.py <separate-directory>` stages the explicit public allowlist. It excludes local progress/handoffs, private exports/artifacts, supplied reference materials, installed tools and old releases. The local development history is retained separately; never push that private history as the public branch.
 
 Fetch corresponding source archives using `python scripts/fetch_library_sources.py`; retain the source manifest and package the verified sources beside binaries. The Qt provisioning archive supplies exact upstream FFmpeg build instructions. Final public-source and package checks must match the tagged source.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

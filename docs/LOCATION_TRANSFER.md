@@ -1,5 +1,7 @@
 # B&KG — Read SLM location and send location text
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Python source 0.3.0a2. **The implemented writer is custom text metadata, not native GPS-coordinate injection.** Its real write/save workflow has not been hardware-tested. Automated tests use mock instruments; live validation used GET only.
 
 ## Use the panel
@@ -30,3 +32,5 @@ See [verified findings](METADATA_GPS_FACT_CHECK.md) for the claims and limits an
 
 
 Stage 6 adds an explicit OpenStreetMap link and Copy map link for validated draft coordinates. Zero coordinates are valid inputs; invalid coordinates disable the link. A click shares the coordinates with the external provider, with no automatic map load. Manual/SLM-reported draft provenance remains visible; a map does not prove fix validity/accuracy or instrument position. Local report project/site/operator/notes live in a separate tab and never become a device setup payload. The existing transfer backend and its confirmation/read-back/audit rules are unchanged.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

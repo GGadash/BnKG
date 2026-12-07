@@ -1,5 +1,7 @@
 # B&KG user guide
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 1. Choose an edition using [the release chooser](../Readme-info-which-relese-to-get.txt). Extract Portable ZIPs completely. Start with the supplied launcher; the app opens disconnected with local capture/logging off.
 2. For a safe preview, use **Demo Lab**. Its three scenarios and spectrum are synthetic. Enable demo table capture or simple CSV logging explicitly. Pausing/stopping produces no further samples and never controls the physical SLM.
 3. To read a real meter, use **Connection** and its current address, or explicit discovery. See [connection guidance](../CONNECTION_GUIDE.md). Credentials are not saved. Enable Web server display on the physical instrument if screen images are unavailable.
@@ -103,3 +105,5 @@ Presets are local in `preferences.ini` and contain no source/destination path or
 Optional screen MP4: see [FFmpeg setup](FFMPEG_SETUP.md) for downloads, installation paths, Browse controls and licensing. Original PNG recording does not need FFmpeg; FLAC audio capture uses its separate workflow.
 
 XLSX exports preserve oversized descriptors/context in a **Text chunks** sheet. A cell beginning `Text chunks:` names the reference: sort its parts by Part, JSON-decode each string, then concatenate to recover the original text. Small values remain inline. JSON/NDJSON remain convenient for programmatic provenance.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

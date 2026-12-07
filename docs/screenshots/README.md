@@ -1,5 +1,7 @@
 # Preview screenshots
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Historical September 2026 development captures; the current interface has later changes. [Browse the Wiki thumbnail gallery](https://github.com/GGadash/BnKG/wiki/Screenshots).
 
 Ten native PNG captures from B&KG 0.4.0a1. Live views use a paused HBK 2255 on firmware 1.3.0.478. Current levels may update while measurement totals remain paused. Demo images are synthetic. These images are illustrative, not calibration or regulatory evidence. Device ID/address labels were hidden in the capture UI; no readings were replaced.
@@ -45,3 +47,5 @@ Identify and single Up/Down actions were explicitly authorized and sent through 
 ## Narrow SLM screen layout; light theme.
 
 ![Narrow SLM screen layout; light theme.](10-slm-spectrum-narrow-light.png)
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

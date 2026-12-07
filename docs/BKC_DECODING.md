@@ -1,5 +1,7 @@
 # Native BKC inspection and saved totals
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Open **Sessions & export → Native BKC → Open BKC…** and select a local `.bkc` file. Reading runs in a background worker and does not contact the meter or change the source file. Use **Load saved A/Z spectra in Frequency** for supported totals. Live acquisition continues independently; the saved spectrum remains frozen. **Save raw inspection JSON…** preserves raw numbers/bytes, descriptors, part hashes and supported decoded totals in a new file without overwriting an existing file.
 
 ## Supported evidence profile
@@ -15,3 +17,5 @@ Two user-supplied ENP/NP projects contained native measurements matching their m
 Unknown firmware/profile/sequence meanings remain raw-only; malformed, oversized, unsupported or inconsistent containers are rejected. Limits include 32 MiB per file, 64 parts, bounded XML and vectors, exact table lengths and no archive extraction paths. No whole ENP/NP project importer, logging/time-series BKC import, native audio decoding from BKC, 2245 support or signature authentication is claimed. Keep the original `.bkc` alongside any exported inspection report.
 
 Implementation: `src/bnkg/core/bkc.py`, `src/bnkg/ui/bkc.py`. Source interpretation follows [standing measurement rules](MEASUREMENT_SEMANTICS.md). For expansion, obtain a matching trusted export and specimen for each new profile before enabling conversion.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

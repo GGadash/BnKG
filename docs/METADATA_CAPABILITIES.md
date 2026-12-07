@@ -1,5 +1,7 @@
 # B&KG — Instrument data and metadata capabilities
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Verified read-only on 2026-09-19: HBK 2255, firmware 1.3.0.478, Web-XI licensed. This is evidence for that device/configuration, not a claim of identical 2245 or other-firmware support. All URLs use the address selected after connection; historical IP examples are not defaults.
 
 ## 2026-09-20 verification update
@@ -48,3 +50,5 @@ Optional local logging keeps raw Outputs and per-snapshot sequence/setup/metadat
 - [Cirrus NoiseTools octave/third-octave analysis overview](https://cirrusresearch.com/product/octave-third-octave-band-ln-calculation-module-for-noisetools/), product reference for band-oriented analysis
 
 Private raw device captures live under excluded `.cache/batch4`; no credential/network settings dump is committed. Sanitized synthetic test fixtures verify decoder behaviour. The UI does not depend on online documentation or an OpenAI account.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

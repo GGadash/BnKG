@@ -1,5 +1,7 @@
 # Web-XI implementation evidence
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Reviewed 2026-09-17. HBK examples are references only; their implementation source is not copied into BnKG.
 
 - [Official Open Interface repository](https://github.com/hbkworld/Open-Interface-for-Sound-Level-Meter): device family, HTTP transport, full functionality dependent on an instrument licence.
@@ -28,3 +30,5 @@ The earlier read-only-alpha paragraph above describes 0.1.0a1; 0.2.0a1 adds only
 ## 2026-09-20 saved directory inventory
 
 [Protocol section 7](https://github.com/hbkworld/Open-Interface-for-Sound-Level-Meter/blob/master/Documentation/SLM%20WebXi%20protocol%20specification.pdf) defines GET directory traversal and File/Directory flags. Verified 2255 Data → dated directory → measurement directory → .total.bkc. Preserve literal `$` delimiters on this firmware (percent-encoded `%24` returns unknown node). Read-only inventory, no Open/GetArchive or other action. See DEVICE_FILES.md.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

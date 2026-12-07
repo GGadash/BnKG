@@ -1,6 +1,8 @@
 # Linux: Ubuntu 22.04 / 24.04 x86-64
 
-Development alpha. Linux packages target these two Ubuntu releases; other distributions and ARM are not validated. Offline GUI/build checks do not establish live SLM or audio-device acceptance. More developed/different editions may be available at [GGadash](https://github.com/GGadash/), including [HBKG](https://github.com/GGadash/HBKG).
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
+Development alpha. Linux packages target these two Ubuntu releases; other distributions and ARM are not validated. Offline GUI/build checks do not establish live SLM or audio-device acceptance. More developed/different editions may be available at [GGadash](https://github.com/GGadash/), including [HBKG](https://github.com/GGadash/HBKG/wiki).
 
 ## Executable Portable
 
@@ -35,3 +37,5 @@ The source launcher is `BnKG_Run_Python.py`. For development install `requiremen
 ```
 
 The GitHub Actions workflow builds on Ubuntu 22.04 and checks the extracted result on both Ubuntu versions. It never contacts a meter or publishes a release automatically. The release notes record actual results; a configured workflow alone is not a passed test.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

@@ -1,5 +1,7 @@
 # Dependency source and library replacement
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 This release uses unmodified Python packages resolved by `requirements.lock` and `uv.lock`. The bundled build inventory records exact installed versions, including development tools that are not intentional runtime dependencies. Licence texts are in `third-party-licenses/` and the separate release notices ZIP.
 
 Qt/PySide6/Shiboken6 use the applicable LGPLv3 option; zeroconf uses LGPL-2.1-or-later. No application restriction prevents debugging, reverse engineering for library modification, replacement or rebuilding under these licences. Original B&KG source is MIT licensed and included in Python Portable as well as the repository.
@@ -31,3 +33,5 @@ The release source ZIP supplies Qt/PySide and FFmpeg corresponding source archiv
 
 
 2026-10-10: Pillow 12.3.0 is pinned in runtime locks for local display resampling. [Exact release/source distribution](https://pypi.org/project/pillow/12.3.0/#files), [upstream tag](https://github.com/python-pillow/Pillow/tree/12.3.0), [complete installed notices](licenses/Pillow-LICENSE.txt). Existing build licence collection includes the wheel licence directory. Optional EXE packaging must inventory collected Pillow codec libraries; the refreshed packages collect the installed notices.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

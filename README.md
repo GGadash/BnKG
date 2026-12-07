@@ -1,5 +1,7 @@
 # B&KG · BnKG
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 **Use at your own risk.** B&KG is under development; information may be incomplete or incorrect. To the extent permitted by applicable law, the developer and distributors are not responsible for data loss, lost measurements or changes to SLM settings arising from use. Read and understand the instructions, check each action and the selected instrument, back up important data, and verify results/settings on the SLM. You may contact B&K/HBK about using third-party apps with your instrument; this does not imply their approval or support.
 
 **SLM Remote Desktop Studio for Open API of HBK 2255 & B&K 2245, by Gadash**
@@ -56,7 +58,7 @@ Actual application captures, PNG format. Live previews use a paused 2255 on firm
 
 [Quick start](QUICK_START.md) · [User guide](docs/USER_GUIDE.md) · [Python setup](RUN_PYTHON.md) · [SLM connection](CONNECTION_GUIDE.md) · [Contents](CONTENT_STRUCTURE.md) · [Build and verify](BUILDING.md) · [Wiki](https://github.com/GGadash/BnKG/wiki) · [Discussions](https://github.com/GGadash/BnKG/discussions)
 
-Visit the [BnKG project](https://github.com/GGadash/BnKG) for source, releases and improvements. Contributions are welcome: use GitHub to report issues, suggest changes and help improve the app. The [developer page](https://github.com/GGadash/) has related releases you can explore and improve too. Look for [HBKG](https://github.com/GGadash/HBKG), a related edition with more features; more developed or different releases may be found there, with separate features and support.
+Visit the [BnKG project](https://github.com/GGadash/BnKG) for source, releases and improvements. Contributions are welcome: use GitHub to report issues, suggest changes and help improve the app. The [developer page](https://github.com/GGadash/) has related releases you can explore and improve too. Look for [HBKG](https://github.com/GGadash/HBKG/wiki), a related edition with more features; more developed or different releases may be found there, with separate features and support.
 
 Optional support: [developer on Ko-fi](https://ko-fi.com/gadash) · [B&KG / HBKG product](https://ko-fi.com/s/06caf1c2f0).
 
@@ -71,3 +73,5 @@ Instrument audio is available in the source app: [FLAC capture, confirmations an
 This software uses FFmpeg playback libraries under LGPL-2.1-or-later; their corresponding source is available with the [release downloads](https://github.com/GGadash/BnKG/releases). See [credits](CREDITS.md) and [source/build details](docs/DEPENDENCY_SOURCES.md).
 
 [Wiki screenshot gallery with clickable thumbnails](https://github.com/GGadash/BnKG/wiki/Screenshots) · [Original PNG previews](https://github.com/GGadash/BnKG/tree/main/docs/screenshots).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

@@ -1,5 +1,7 @@
 # Building an SLM GPS and Marker App
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Generic implementation guide · 2026-10-12
 
 For mobile or desktop applications working with HBK 2255 / B&K 2245 and their Open Interface / Web-XI. Independent of programming language and UI framework. This is a design reference, not an implemented upload specification or authorization to write to an instrument.
@@ -108,3 +110,5 @@ Build local acquisition/storage and marker editing first, then offline export/re
 When separately authorized, use one disposable measurement for a bounded native test: one known location annotation and one marker interval. Verify read-back, reconnect and PC import. Confirm no duplicate creation after an ambiguous-response recovery and no changes to original readings or unrelated records. Keep factory reset, calibration, service and destructive actions outside this feature.
 
 This document records a proposed reusable design. No app implementation or instrument writes were performed to create it. Related reference: [SLM parameters, files and safe controls](SLM_WEBXI_PARAMETERS_FILES_AND_SAFE_CONTROLS_QUICK_GUIDE.md).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

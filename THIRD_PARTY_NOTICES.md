@@ -1,5 +1,7 @@
 # B&KG — Third-Party Notices
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Original code: MIT, Copyright (c) 2026 Gadash (Akila DJ).
 
 The resolved set is in uv.lock. Local packages include available installed licence texts under third-party-licenses and a build-environment inventory. The inventory includes development tools and is not a minimal runtime bill of materials. See docs/DEPENDENCY_SOURCES.md for exact-version source locations and library replacement/rebuild instructions.
@@ -53,3 +55,5 @@ This software uses FFmpeg playback libraries under LGPL-2.1-or-later. Correspond
 ## Python runtime dependencies
 
 The Windows build contains OpenSSL 3.5.8 (Apache-2.0), libffi (MIT), SQLite 3.53.1 (public domain) and Microsoft runtime libraries. Complete OpenSSL, libffi and Python Windows runtime notices, including Microsoft redistribution restrictions, are retained in `packaging/licenses/` and packaged `third-party-licenses/standard-licences/`. The Microsoft libraries are for use on Windows only. Linux uses its collected Python runtime and host system libraries; library versions can differ by platform. Sources: [OpenSSL](https://github.com/openssl/openssl/tree/openssl-3.5.8), [libffi](https://github.com/libffi/libffi), [SQLite](https://sqlite.org/copyright.html), and [CPython licensing](https://docs.python.org/3.12/license.html).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

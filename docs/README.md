@@ -1,5 +1,7 @@
 # Documentation
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 B&KG is under development. Verify readings and settings on the instrument. Start with [overall information](../README-INFO.md) and [quick start](../QUICK_START.md).
 
 ## Everyday use
@@ -16,6 +18,8 @@ B&KG is under development. Verify readings and settings on the instrument. Start
 
 Historical development notes, private hardware evidence, supplied reference screenshots and account-transfer snapshots are local maintainer material, excluded from public packages. See [folder structure](../CONTENT_STRUCTURE.md).
 
-Find more developed/different editions on [GGadash](https://github.com/GGadash/), including [HBKG](https://github.com/GGadash/HBKG). [Wiki](https://github.com/GGadash/BnKG/wiki) · [Discussions](https://github.com/GGadash/BnKG/discussions).
+Find more developed/different editions on [GGadash](https://github.com/GGadash/), including [HBKG](https://github.com/GGadash/HBKG/wiki). [Wiki](https://github.com/GGadash/BnKG/wiki) · [Discussions](https://github.com/GGadash/BnKG/discussions).
 
 [Wiki screenshot gallery with clickable thumbnails](https://github.com/GGadash/BnKG/wiki/Screenshots) · [Original PNG previews](https://github.com/GGadash/BnKG/tree/main/docs/screenshots).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

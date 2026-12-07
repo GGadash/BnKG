@@ -1,5 +1,7 @@
 # B&KG — Connect the SLM
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 This app is under construction. For more complete version of the app pls visit the Dev's GitHub page: [https://github.com/GGadash](https://github.com/GGadash). Optional support: [Ko-fi](https://ko-fi.com/gadash).
 
 ## Connect to the current address
@@ -86,3 +88,5 @@ Current session-control policy (2026-10-10): successful actions keep controls ar
 
 
 Stopped-state update: Start/Pause works from ResultMeasured after Stop using the ordinary advertised action, without ResetStart. Stop on an already stopped meter is a harmless no-op. Short Stopping/RampingDown transitions are read again briefly; no command is automatically resent. If still busy, wait and click deliberately. Measurement controls do not require an illuminated display. Wake / Identify can refresh a sleeping/static display; downloaded PNGs may lag verified measurement state.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

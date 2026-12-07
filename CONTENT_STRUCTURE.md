@@ -1,5 +1,7 @@
 # Project and package contents
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Start with [README-INFO.md](README-INFO.md), [README.md](README.md) and [the documentation index](docs/README.md).
 
 | Location | Purpose | Distribution |
@@ -23,3 +25,5 @@ Start with [README-INFO.md](README-INFO.md), [README.md](README.md) and [the doc
 Cleanup on 2026-10-14 archived old release assets under `_LOCAL_ARCHIVE/2026-10-14-release-preparation/historical-release-assets/`; only reproducible build and test caches were removed. Private measurements and original development history are retained locally. The user authorized a fresh curated public history. Public packages are assembled from explicit file lists, not whole-folder copies.
 
 The advanced references remain separate from everyday help. [Contributions](CONTRIBUTING.md), [build instructions](BUILDING.md) and [roadmap](ROADMAP.md) describe further development. Private transfer ZIPs are immutable historical snapshots and are not suitable GitHub release assets.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

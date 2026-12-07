@@ -1,5 +1,7 @@
 # B&KG — Display and recording guide
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Stage 5 source implementation, 2026-09-28. Refreshed release packages include this work. The original milestone used offline fixtures. Live 2255 and local FFmpeg acceptance resumed on 2026-10-01; see `RELEASE_NOTES.md` for exact results and remaining gaps.
 
 ## Display tools
@@ -50,3 +52,5 @@ The screen archive remains independent and its `video.mp4` remains silent. An ex
 
 
 Filter reference: [Pillow resampling filters](https://pillow.readthedocs.io/en/stable/handbook/concepts.html#filters). Scaling is local; original PNG saving and recording still preserve received bytes.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

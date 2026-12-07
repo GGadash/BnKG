@@ -1,5 +1,7 @@
 # BnKG — Measurement source, period and labelling rules
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Standing user requirements recorded 2026-09-27. Apply to future changes across Dashboard, Frequency Analysis, tables/charts, saved-file readers, sessions and all exports/reports. These are requirements, not a claim that new modes are already implemented or supported by the connected SLM.
 
 ## Instrument values first
@@ -34,3 +36,5 @@ Use conventional descriptor-backed names such as LAeq, LCeq and LZeq. Do not inf
 Carry source (instrument/calculated/simulation), parameter/weightings, aggregation kind (measurement total/interval/current time-weighted), verified interval or duration, time basis, measurement identity and band descriptors wherever supplied. Unknown metadata stays unknown rather than being guessed.
 
 Future tests must distinguish a whole-measurement LAeq/LZeq, a verified 125 ms interval Leq, a current LAF/LZF, and a differently paced output such as the existing 250 ms current spectrum. Verify calculated labels and provenance survive view changes, saved-file loading and export. Confirm missing direct A/C outputs are never silently filled by Z-derived values. These are planned acceptance requirements; this documentation update makes no application changes.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

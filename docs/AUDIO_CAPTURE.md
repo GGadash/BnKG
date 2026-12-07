@@ -1,5 +1,7 @@
 # Instrument audio capture
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 Connect to the SLM, open **SLM Display → Instrument Audio**, then **Inspect audio**. Choose a maximum duration (1–60 minutes), select **Capture FLAC**, review the confirmations, and choose a private local folder. Stop audio ends local capture; it never stops the SLM measurement.
 
 If Analysis quality is Disabled and the meter is idle (Activated), B&KG offers a temporary change to Continuous with two confirmations. This setting also enables instrument-side audio recording during measurement. B&KG does not start a measurement. It restores Disabled when capture ends, provided the state/value still permit the exact approved restoration. A disconnected meter, external setting change or failed read-back produces a visible warning and a manifest requiring attention. Check the instrument's Audio recording → Analysis quality if restoration fails. No routine retry overwrites external changes.
@@ -28,3 +30,5 @@ A verified startup pattern on the 2255 used one absolute timestamp followed by a
 Audio may contain conversations. Keep captures private and inspect them before sharing. Device passwords are not placed in capture manifests. Maximum original data is 192 MiB, 60000 messages or one hour, whichever is reached first; wrapping has a 60-second cap. Close/disconnect waits for worker cleanup. Avoid switching instrument settings or starting a measurement during a temporary setting session.
 
 Verified on 2255 firmware 1.3.0.478; other instruments/firmware may reject capture and retain originals. See [acceptance and remaining limits](RELEASE_NOTES.md).
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

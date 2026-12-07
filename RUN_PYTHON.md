@@ -1,5 +1,7 @@
 # B&KG — Run the Python app
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 **Automated option:** copy `Rename-And-Setup-BnKG.cmd` and `Rename-And-Setup-BnKG.ps1` to the parent folder, close the app/Codex, then run the CMD there. It verifies and renames HBKG → BnKG, preserves/recreates .venv, installs dependencies and checks startup. Already renamed? Run `Setup-BnKG-After-Move.cmd` inside the project. Read `SETUP_AND_RENAME_INSTRUCTIONS.txt` for step-by-step instructions and recovery. Reopen the new Codex project manually afterward.
 
 **B&KG = BnKG.** Recommended project folder: **`BnKG`**; rename the existing folder using the numbered steps in [Moving the project](BUILDING.md). Display name: **B&KG - SLM Remote Desktop Studio for Open API of HBK 2255 & B&K 2245, by Gadash**. Python package: `bnkg`; source launcher: `BnKG_Run_Python.py`. Graphic wordmarks intentionally retain their existing design. See `BUILDING.md` for moving or renaming the project folder.
@@ -48,3 +50,5 @@ Local capture/logging controls are under **Data table**. Monitoring updates curr
 SLM Screen keeps the last image when stale/disconnected and offers native-resolution PNG save. Identify is a deliberate guarded device action, not automatic power wake. Original-frame recording, FLAC capture, playback and optional external FFmpeg media export are available; see docs/RECORDING_PLAN.md and docs/AUDIO_CAPTURE.md. About includes developer and Ko-fi links with copy buttons and feedback.
 
 Location: Metadata now includes manual coordinates (initially empty; not an acquired fix), copying valid SLM coordinates and a guarded transfer to one enabled Text slot. This does not change native GPS. Two confirmations, arming, idle-state/access checks, read-back and a local audit apply. Automatic PC/phone location is pending. See [location transfer instructions](docs/LOCATION_TRANSFER.md). Live writes were not tested.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.

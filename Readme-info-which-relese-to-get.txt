@@ -1,3 +1,7 @@
+HBKG is the successor app to B&KG / BnKG and is recommended for most new use:
+https://github.com/GGadash/HBKG/wiki
+HBKG has many more features and will usually be the better choice. Rare BnKG visual or internal/layout/code-structure details may still be useful.
+
 B&KG / BnKG — Which release should I get?
 
 Use at your own risk. B&KG is under development; information may be incomplete or incorrect. To the extent permitted by applicable law, the developer and distributors are not responsible for data loss, lost measurements or changes to SLM settings arising from use. Read and understand the instructions, check each action and the selected instrument, back up important data, and verify results/settings on the SLM. You may contact B&K/HBK about using third-party apps with your instrument; this does not imply their approval or support.
@@ -44,9 +48,12 @@ endorsement, warranty or measurement/regulatory compliance claim is made.
 Read README-INFO.md, QUICK_START.md, LEGAL.md, CREDITS.md and THIRD_PARTY_NOTICES.md.
 
 Developer/related and possibly more developed editions: https://github.com/GGadash/
-HBKG: https://github.com/GGadash/HBKG
+HBKG: https://github.com/GGadash/HBKG/wiki
 Source and contributions: https://github.com/GGadash/BnKG
 Wiki: https://github.com/GGadash/BnKG/wiki
 Discussions: https://github.com/GGadash/BnKG/discussions
 Developer support: https://ko-fi.com/gadash
 B&KG / HBKG product: https://ko-fi.com/s/06caf1c2f0
+
+Successor: HBKG is the recommended successor to B&KG / BnKG:
+https://github.com/GGadash/HBKG/wiki

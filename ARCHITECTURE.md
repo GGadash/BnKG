@@ -1,5 +1,7 @@
 # B&KG — Current Architecture
 
+> **HBKG is the successor.** [HBKG](https://github.com/GGadash/HBKG/wiki) is generally recommended for new use because it has many more features. BnKG can still be useful where a particular visual detail or internal/layout/code-structure choice is preferred.
+
 - BnKG_Run_Python.py: Python 3.12–3.14 source launcher, optional reuse of project .venv, clear dependency errors.
 - core/webxi.py: bounded allowlisted JSON/PNG reads, identity/action metadata, optional in-memory password, no redirects/ambient credentials. Only armed and capability-checked StartPause/Stop/Identify writes (measurement actions also state-gated); Stop requires two confirmations; ambiguous outcomes disarm without retry.
 - core/discovery.py: explicit mDNS Web-XI browsing and bounded local IPv4 scanning. Maximum /24, 12 concurrent workers, cancellation, separate identification versus merely responding IPs.
@@ -97,3 +99,5 @@ Metadata filters change presentation while retaining selected Dashboard keys. Lo
 `core/export_profiles.py` provides immutable normalized export configurations, strict bounded settings serialization and content descriptions matched to current format writers. `ui/export_profiles.py` previews, applies and maintains named options under `export_profiles_v1`, independently of Dashboard presets. Invalid stored schemas/content are preserved rather than silently migrated. No profile contains measurements or paths and no profile auto-applies or starts a job.
 
 MainWindow derives both content preview and job arguments from normalized options, rejecting empty/unknown parameter choices before a save dialog. Unsupported raw/spectrum flags are inactive. During export, option/source controls lock and the preview uses `ExportJob`'s captured options/source/destination, not mutable next-session state. Repeated identical logging updates do not reset preview scroll position. The existing exporter, seven file formats, independent SQLite snapshot, cancellation/shutdown and non-overwriting publication remain unchanged. The preview performs no source I/O and makes no data-availability/count/size claims.
+
+**Successor:** [HBKG](https://github.com/GGadash/HBKG/wiki) is the recommended successor to B&KG / BnKG. It generally has more features; selected BnKG visual or internal/code-layout details may still be useful in rare cases.
